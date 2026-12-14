@@ -9,19 +9,19 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/29D4934B27/",
     "posted_at": "2026-12-07",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "451f4134e410",
     "company": "Origin",
-    "title": "CVAT Annotation Intern",
+    "title": "CVAT Annotator",
     "department": "Computer Visions & AI",
     "location": "Bengaluru, India (Remote)",
     "type": "Full-time",
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/4B8E3A0B33/",
     "posted_at": "2026-12-02",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "d2b31b6bae69",
@@ -33,7 +33,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/FDDAECC690/",
     "posted_at": "2026-10-30",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "e764e428e3dc",
@@ -45,7 +45,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/299BD1EDC8/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "175076a8a620",
@@ -57,7 +57,7 @@
     "salary": "USD 100,000–350,000",
     "url": "https://apply.workable.com/origin-10x/j/EC46A2853B/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "7a09198afe3d",
@@ -69,7 +69,19 @@
     "salary": "USD 100,000–300,000",
     "url": "https://apply.workable.com/origin-10x/j/F140311046/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "1a0f7ac5266c",
+    "company": "Origin",
+    "title": "Forward Deployment Engineer",
+    "department": "Deployment",
+    "location": "Bengaluru, India",
+    "type": "Full-time",
+    "salary": "",
+    "url": "https://apply.workable.com/origin-10x/j/D7AF5CFBD6/",
+    "posted_at": "2026-12-09",
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "c2a66cd3c61a",
@@ -81,19 +93,19 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/9EAFCC39DA/",
     "posted_at": "2026-11-09",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
-    "id": "1a0f7ac5266c",
+    "id": "08db233607e5",
     "company": "Origin",
-    "title": "Forward Deployment Engineer",
-    "department": "Deployment",
+    "title": "Lead Engineer - Embedded Hardware, Power & Safety",
+    "department": "Embedded",
     "location": "Bengaluru, India",
     "type": "Full-time",
     "salary": "",
-    "url": "https://apply.workable.com/origin-10x/j/D7AF5CFBD6/",
-    "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "url": "https://apply.workable.com/origin-10x/j/1C34EC23E7/",
+    "posted_at": "2026-12-14",
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "5f25496e463e",
@@ -105,7 +117,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/A4F2F2D285/",
     "posted_at": "2026-11-06",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "2545a8f0ff5a",
@@ -117,7 +129,19 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/E8B21B37D8/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "35a3d43eaaa2",
+    "company": "Origin",
+    "title": "Talent Acquisition Executive",
+    "department": "Operations",
+    "location": "Bengaluru, India",
+    "type": "Full-time",
+    "salary": "",
+    "url": "https://apply.workable.com/origin-10x/j/D5C86120DB/",
+    "posted_at": "2026-12-10",
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "e08ab6f189f9",
@@ -129,7 +153,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/9CCD93B333/",
     "posted_at": "2026-11-30",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "ac24704ac1dd",
@@ -141,7 +165,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/143609825F/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "eeb3363c9144",
@@ -153,7 +177,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/F5FB63102A/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "95f33c6fedb0",
@@ -165,7 +189,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/EC7F20B562/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "cdd4f11835af",
@@ -177,7 +201,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/6EC462D4CF/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "4c955d3585d2",
@@ -189,7 +213,7 @@
     "salary": "",
     "url": "https://apply.workable.com/origin-10x/j/50BC27C803/",
     "posted_at": "2026-10-23",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "a4ec060c8254",
@@ -201,7 +225,7 @@
     "salary": "$75K - $150K",
     "url": "https://www.ycombinator.com/companies/lighthouz-ai/jobs/lcnoXxx-founding-account-executive",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "eac3e3cf3eaa",
@@ -213,7 +237,7 @@
     "salary": "₹2M - ₹3.5M INR",
     "url": "https://www.ycombinator.com/companies/lighthouz-ai/jobs/05KYNGI-software-engineer-4-6-years-experience",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "67b9ac748608",
@@ -225,7 +249,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8692639-quality-engineer",
     "posted_at": "2026-11-09",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "1032096afbdc",
@@ -237,7 +261,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8653901-sr-systems-engineer-avionics-mission-systems",
     "posted_at": "2026-11-02",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "b648e3692aa8",
@@ -249,7 +273,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8635015-powertrain-systems-flight-test-engineer",
     "posted_at": "2026-10-29",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "4924bd81ead4",
@@ -261,7 +285,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8588170-structural-analysis-engineer",
     "posted_at": "2026-10-22",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "b3d0231e82b6",
@@ -273,7 +297,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8567105-principal-systems-architect-technical-lead",
     "posted_at": "2026-10-19",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "7f29e0e02062",
@@ -285,7 +309,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8510992-mechanical-design-engineer-propulsion",
     "posted_at": "2026-10-07",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "b11a5fe8e82f",
@@ -297,7 +321,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8496503-systems-compliance-and-verification-engineers-all-levels",
     "posted_at": "2026-10-05",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "4d60b7d4a6a1",
@@ -309,7 +333,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8446312-logistics-coordinator",
     "posted_at": "2026-09-24",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "4ae65fff5885",
@@ -321,7 +345,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8446240-logistics-operative",
     "posted_at": "2026-09-24",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "785edfe51747",
@@ -333,19 +357,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8375878-senior-supplier-quality-engineer",
     "posted_at": "2026-09-14",
-    "scraped_at": "2026-12-07"
-  },
-  {
-    "id": "0686d67660a5",
-    "company": "Greenjets",
-    "title": "Production Planning Lead",
-    "department": "Operations",
-    "location": "Milton Keynes, United Kingdom",
-    "type": "",
-    "salary": "",
-    "url": "https://careers.greenjets.com/jobs/8208776-production-planning-lead",
-    "posted_at": "2026-08-12",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "82adb8615e2a",
@@ -357,7 +369,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8146693-engineering-general-interest",
     "posted_at": "2026-07-30",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "527098e3c32c",
@@ -369,19 +381,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/8077294-manufacturing-operations-general-interest",
     "posted_at": "2026-07-16",
-    "scraped_at": "2026-12-07"
-  },
-  {
-    "id": "cfe82bfbccc7",
-    "company": "Greenjets",
-    "title": "Remote Pilot - Fixed-wing UAS",
-    "department": "Operations",
-    "location": "Milton Keynes, United Kingdom",
-    "type": "",
-    "salary": "",
-    "url": "https://careers.greenjets.com/jobs/7967662-remote-pilot-fixed-wing-uas",
-    "posted_at": "2026-06-24",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "279c5a8a8a68",
@@ -393,43 +393,7 @@
     "salary": "",
     "url": "https://careers.greenjets.com/jobs/7773488-manufacturing-engineer",
     "posted_at": "2026-05-21",
-    "scraped_at": "2026-12-07"
-  },
-  {
-    "id": "59366150b434",
-    "company": "Greenjets",
-    "title": "Aircraft Development Engineer",
-    "department": "Engineering - Applications",
-    "location": "Milton Keynes, United Kingdom",
-    "type": "",
-    "salary": "",
-    "url": "https://careers.greenjets.com/jobs/7100573-aircraft-development-engineer",
-    "posted_at": "2026-01-23",
-    "scraped_at": "2026-12-07"
-  },
-  {
-    "id": "43bf792b9e69",
-    "company": "Greenjets",
-    "title": "Mechanical Design Engineer",
-    "department": "Engineering - Applications",
-    "location": "Milton Keynes, United Kingdom",
-    "type": "",
-    "salary": "",
-    "url": "https://careers.greenjets.com/jobs/7100546-mechanical-design-engineer",
-    "posted_at": "2026-01-23",
-    "scraped_at": "2026-12-07"
-  },
-  {
-    "id": "ef85f1bac850",
-    "company": "Greenjets",
-    "title": "Production Technician",
-    "department": "Operations",
-    "location": "Milton Keynes, United Kingdom",
-    "type": "",
-    "salary": "",
-    "url": "https://careers.greenjets.com/jobs/7005713-production-technician",
-    "posted_at": "2026-01-06",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "479f246afde5",
@@ -441,7 +405,7 @@
     "salary": "",
     "url": "https://job-boards.eu.greenhouse.io/risalabs/jobs/4751842101",
     "posted_at": "2026-01-12",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "aa6569c28978",
@@ -453,7 +417,7 @@
     "salary": "",
     "url": "https://job-boards.eu.greenhouse.io/risalabs/jobs/4846886101",
     "posted_at": "2026-04-21",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "3dc9eff30236",
@@ -465,7 +429,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Sales-Business-Development-Executive.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "9e5070348fcb",
@@ -477,7 +441,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/product-sales-operations.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "7b2081513d2e",
@@ -489,7 +453,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Product-Marketing-Specialist.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "47fa3cf00317",
@@ -501,7 +465,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Demand-Generation-Specialist.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "884875c57ed1",
@@ -513,7 +477,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Sales-Operations-Specialist.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "b0db73037258",
@@ -525,7 +489,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Customer-Success-Specialist.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "885b5e8dc7f0",
@@ -537,7 +501,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Junior-Product-Owner.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "f40cea092683",
@@ -549,7 +513,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Full-Stack-Developer.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "37ac1fe9e966",
@@ -561,7 +525,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Mobile-App-Developer.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "ee79ce775d7d",
@@ -573,7 +537,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Junior-Site-Reliability-Engineer.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "53fc179e93b8",
@@ -585,7 +549,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Junior-QA-Engineer.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "0a1739b229c8",
@@ -597,7 +561,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/Documentation-Specialist.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "431c7369456d",
@@ -609,7 +573,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/UI-Developer.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "71981e691deb",
@@ -621,7 +585,7 @@
     "salary": "",
     "url": "https://www.devicethread.com/careers/UI-UX-Designer.html",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "ea0844b63ee3",
@@ -633,7 +597,7 @@
     "salary": "",
     "url": "https://refold.notion.site/398b06e6391e81c58d8de9e8ada1c08f",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "a91d18da7db7",
@@ -645,7 +609,7 @@
     "salary": "",
     "url": "https://refold.notion.site/3ddb06e6391e8044803dde0f29d03017",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "dbcb055fe21e",
@@ -657,7 +621,7 @@
     "salary": "",
     "url": "https://refold.notion.site/21fb06e6391e802b84a7ce41393b3729",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "2f04cdb904c3",
@@ -669,7 +633,7 @@
     "salary": "",
     "url": "https://refold.notion.site/3bbb06e6391e804da3e1e3bc1944f21a",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "677ed1ef65d7",
@@ -681,7 +645,7 @@
     "salary": "",
     "url": "https://refold.notion.site/21fb06e6391e80f69397d3fff05769e9",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "a42a9f5be5fe",
@@ -693,7 +657,7 @@
     "salary": "",
     "url": "https://refold.notion.site/39db06e6391e80768347d50629222fab",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "2ad108c15000",
@@ -705,7 +669,7 @@
     "salary": "",
     "url": "https://refold.notion.site/39db06e6391e8078ab55ebe2d67c1515",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "535dc1077b0c",
@@ -717,7 +681,7 @@
     "salary": "",
     "url": "https://refold.notion.site/222b06e6391e80069329cab6f62e38e3",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "4e47b9052b84",
@@ -729,7 +693,7 @@
     "salary": "",
     "url": "https://refold.notion.site/220b06e6391e807aa68fc4ff6ca00a83",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "709f9faa2fc6",
@@ -741,7 +705,7 @@
     "salary": "",
     "url": "https://refold.notion.site/405b06e6391e8190900ce78defafe759",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "74d374c19462",
@@ -753,7 +717,7 @@
     "salary": "",
     "url": "https://refold.notion.site/40db06e6391e81ecb813e7cec26528b3",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   },
   {
     "id": "cc2042893139",
@@ -765,6 +729,6 @@
     "salary": "",
     "url": "https://refold.notion.site/3a5b06e6391e80dcaf0bdc32f0d5d4a7",
     "posted_at": "",
-    "scraped_at": "2026-12-07"
+    "scraped_at": "2026-12-14"
   }
 ]
